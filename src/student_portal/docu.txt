@@ -1,0 +1,8 @@
+Haupt Funktionen 
+1. Eine Student liste anzegen
+2. Input für Name und Fach
+
+Erweiterungen:
+1. Student löschen -> jeder Student erhaltet DELETE button
+2. Noten hinzufügen -> 
+3. Suchfeld (Während man tippt Liste live filtert)
